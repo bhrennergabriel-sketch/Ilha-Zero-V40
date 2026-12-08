@@ -1,0 +1,15 @@
+ILHA ZERO v32 - COMO COLOCAR NO GITHUB PAGES
+
+1) No GitHub, crie um repositório (público) e envie estes 3 arquivos para a raiz:
+   index.html, config.js, version.json
+2) Settings > Pages > Branch: main, pasta / (root) > Save.
+   O jogo abre em https://SEUUSUARIO.github.io/NOME-DO-REPO/
+3) Firebase (console.firebase.google.com): crie o projeto, ative Authentication > Google
+   e o Firestore (cole as regras que te passei). Em Authentication > Settings > Domínios
+   autorizados, adicione SEUUSUARIO.github.io
+4) Preencha o config.js com apiKey, authDomain, projectId, appId e o Web client ID.
+5) Abra o link e entre você primeiro: seu ID será 1000000 (administrador).
+
+NOVA VERSÃO: troque o index.html no GitHub e mude o número no version.json (ex.: "v32").
+Quem estiver jogando vê o aviso "Nova versão, toque para atualizar".
+O progresso é guardado no aparelho e na nuvem, então não se perde ao atualizar.
